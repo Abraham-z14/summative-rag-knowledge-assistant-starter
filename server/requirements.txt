@@ -1,5 +1,8 @@
+
 flask==3.0.3
 flask-cors==4.0.1
 python-dotenv==1.0.1
 requests==2.32.3
 chromadb==0.5.5
+numpy==1.26.4
+posthog==3.7.0
