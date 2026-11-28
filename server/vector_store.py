@@ -38,6 +38,7 @@ def get_embedding(text: str) -> list[float]:
         json={
             "model": Config.EMBEDDING_MODEL,
             "input": text,
+            "keep_alive": 0,
         },
         timeout=120,
     )
